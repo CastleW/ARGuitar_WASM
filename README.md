@@ -31,6 +31,14 @@ To play ARGuitar, you can build your own physical practice neck in about 15 minu
 4. **Mount**:
    - Stick the continuous 64 cm strip onto a piece of wood molding (~45–46 mm wide), heavy corrugated card, or a ruler/yardstick.
 
+### 🧊 Optional: 3D-Printable Modular Travel Neck (STL · AutoCAD DXF · Fusion)
+
+Prefer a rigid, backpack-packable 3D-printed travel neck with physical fret wires, recessed flat ArUco fiducial pockets, enclosed mortise-and-tenon joints, snap-fit cross-pins, and built-in `Ø 7 mm` strap rings on both ends? Every piece prints flat with **zero supports**, and the complete 4-segment + 3-pin kit fits on a single **`194.5 × 198.0 mm`** build plate (and Tinkercad's `200×200 mm` workplane):
+
+- 📦 [**Complete Single-Plate Kit STL (4 Segments + 3 Snap Pins)**](public/neck/cad/arguitar_all_4_segments_tinkercad_plate.stl)
+- 🧩 **Individual Parts**: [Segment 1 (Headstock/Nut)](public/neck/cad/arguitar_segment_1_headstock_nut.stl) · [Segment 2 (Frets 3–7)](public/neck/cad/arguitar_segment_2_frets_3_to_7.stl) · [Segment 3 (Frets 8–16)](public/neck/cad/arguitar_segment_3_frets_8_to_16.stl) · [Segment 4 (Strum Body)](public/neck/cad/arguitar_segment_4_strum_body.stl) · [Snap-Fit Cross-Pin](public/neck/cad/arguitar_snap_cross_pin.stl)
+- 📐 **CAD & Laser-Cutter Files**: [AutoCAD 1:1 DXF (`1 unit = 1 mm`)](public/neck/cad/arguitar_parametric_neck_1to1.dxf) · [Tinkercad 2D Profile SVG](public/neck/cad/arguitar_tinkercad_2d_extrude.svg) · [Autodesk Fusion Parametric Script (`.py`)](public/neck/cad/arguitar_fusion360_script.py)
+
 - **True AR Experience**: Place augmented reality guitar fret markers directly on your physical guitar neck using your webcam
 - **Marker-Based Detection**: Uses 5 strategically calibrated ArUco markers (Headstock, Fret 5, Frets 9-10, Frets 14-15, and Strum Zone) with projective perspective mapping
 - **AI Chord Recognition**: AI analyzes marker positions to identify chord shapes and finger placements

@@ -83,6 +83,58 @@
       margin: 8px 0 0 20px;
       padding: 0;
     }
+    .cad-card {
+      background: rgba(15, 23, 42, 0.72);
+      padding: 18px 20px;
+      border-radius: 8px;
+      margin-top: 16px;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-left: 4px solid #10b981;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .cad-card h2 {
+      margin: 0 0 6px 0;
+      font-size: 17px;
+      color: #34d399;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .cad-badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #a7f3d0;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .cad-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .cad-links a {
+      color: #6ee7b7;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      padding: 6px 13px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 13px;
+      transition: background 0.15s ease;
+    }
+    .cad-links a.primary-cad {
+      background: rgba(16, 185, 129, 0.24);
+      color: #ecfdf5;
+      font-weight: 600;
+    }
+    .cad-links a:hover {
+      background: rgba(16, 185, 129, 0.3);
+    }
     .page {
       background: #ffffff;
       width: 280mm;
@@ -147,12 +199,33 @@
     </div>
 
     <div class="instructions">
-      <strong>🛠️ Quick 3-Step Assembly Guide:</strong>
+      <strong>🛠️ Quick 3-Step Assembly Guide (Paper &amp; Card):</strong>
       <ol>
         <li><strong>Print at 100%:</strong> Ensure printer scale is set to <strong>100% (Actual Size)</strong>. Measure the 50mm blue scale check bar on each sheet with a ruler to verify accuracy.</li>
-        <li><strong>Cut & Align Overlaps:</strong> Cut along the red dashed lines on Sheet 2 and Sheet 3. Place them over the shaded overlap tabs on Sheet 1 and Sheet 2, aligning the red crosshairs.</li>
+        <li><strong>Cut &amp; Align Overlaps:</strong> Cut along the red dashed lines on Sheet 2 and Sheet 3. Place them over the shaded overlap tabs on Sheet 1 and Sheet 2, aligning the red crosshairs.</li>
         <li><strong>Mount on Card or Wood:</strong> Glue or tape the assembled 64cm strip onto a 45–46mm wide piece of wood moulding, heavy card, or a yardstick/ruler. Launch ARGuitar and play!</li>
       </ol>
+    </div>
+
+    <div class="cad-card">
+      <h2>
+        🧊 Optional 3D-Printable Modular Travel Neck
+        <span class="cad-badge">Fits One 200×200 mm Plate · Zero Supports</span>
+      </h2>
+      <p style="margin: 4px 0 8px 0; color: #cbd5e1;">
+        Have a 3D printer or laser cutter? Print a stiffened 13 mm tactile travel neck featuring raised equal-temperament frets, 6 string guide ribs, recessed flat 38.4×38.4 mm pockets for the 5 printed ArUco squares, enclosed mortise-and-tenon sleeves with snap-fit locking pins, and Ø 7 mm strap rings on both ends for a string shoulder strap.
+      </p>
+      <div class="cad-links">
+        <a class="primary-cad" href="cad/arguitar_all_4_segments_tinkercad_plate.stl" download>📦 All-in-One Build Plate STL (4 Segments + 3 Pins · 194.5×198 mm)</a>
+        <a href="cad/arguitar_segment_1_headstock_nut.stl" download>Segment 1 STL (Headstock/Nut)</a>
+        <a href="cad/arguitar_segment_2_frets_3_to_7.stl" download>Segment 2 STL (Frets 3–7)</a>
+        <a href="cad/arguitar_segment_3_frets_8_to_16.stl" download>Segment 3 STL (Frets 8–16)</a>
+        <a href="cad/arguitar_segment_4_strum_body.stl" download>Segment 4 STL (Strum Body)</a>
+        <a href="cad/arguitar_snap_cross_pin.stl" download>Snap Cross-Pin STL</a>
+        <a href="cad/arguitar_parametric_neck_1to1.dxf" download>📐 AutoCAD 1:1 DXF</a>
+        <a href="cad/arguitar_tinkercad_2d_extrude.svg" download>Tinkercad 2D SVG</a>
+        <a href="cad/arguitar_fusion360_script.py" download>Autodesk Fusion Script (.py)</a>
+      </div>
     </div>
   </div>
 

@@ -25,3 +25,20 @@ dist-ssr
 
 # ArUco session recordings (large video + metrics files)
 recordings/
+
+# Local scratch scripts, promotion notes, and private contest drafts
+scratch/
+docs/instructables/
+.github/docs/instructables/
+Instructables.md
+Promotion.md
+posts.md
+ideas.md
+PRODUCT.md
+DESIGN.md
+
+# Local agent / critique tooling
+.impeccable/
+.github/agents/
+.github/hooks/
+.github/skills/
